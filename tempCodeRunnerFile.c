@@ -1,4 +1,4 @@
-nt BubbleSort(){
+
 // int i,n,temp = 0;
     
 //     printf("Enter Array Size: ");
